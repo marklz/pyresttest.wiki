@@ -1,6 +1,5 @@
 ## Extractor: jmespath
-The 'jmespath' extractor provides fulll [JMESPath](http://jmespath.org/) implementation to grab data from JSON and requires jmespath library to be available for import
-Full range of JMESPath expressions is supported.
+The 'jmespath' extractor provides fulll [JMESPath](http://jmespath.org/) implementation to grab data from JSON and requires jmespath library to be available for import. Full range of JMESPath expressions is supported.
 
 **Example:**
 Given this JSON:
