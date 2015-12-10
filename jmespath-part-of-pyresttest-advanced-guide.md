@@ -26,29 +26,30 @@ Given this JSON:
          {"missing": "different"}
       ],
       "foo": {"bar": "baz"}
-   },
-   "test7" : {
-      "ops": {
-         "functionA": {"numArgs": 2},
-         "functionB": {"numArgs": 3},
-         "functionC": {"variadic": 4}
-      }
-   },
-   "test8" : {
-      "reservations": [
-         { "instances": [ {"state": "running"}, {"state": "stopped"} ] },
-         { "instances": [ {"state": "terminated"}, {"state": "runnning"} ] }
-      ]
-   },
-   "test9" : [ [0, 1], 2, [3], 4, [5, [6, 7]] ],
-   "test10" : { "machines": [ {"name": "a", "state": "running"}, {"name": "b", "state": "stopped"}, {"name": "c", "state": "running"} ] },
-   "test11" : {
-      "people": [
-         { "name": "b", "age": 30, "state": {"hired": "ooo"} },
-         { "name": "a", "age": 50, "state": {"fired": "ooo"} },
-         { "name": "c", "age": 40, "state": {"hired": "atwork"} } ]
-   } ,
-   "test12" : { "myarray": [ "foo", "foobar", "barfoo", "bar", "baz", "barbaz", "barfoobaz" ] }
+   }
+[comment],
+[comment]   "test7" : {
+[comment]      "ops": {
+[comment]         "functionA": {"numArgs": 2},
+[comment]         "functionB": {"numArgs": 3},
+[comment]         "functionC": {"variadic": 4}
+[comment]      }
+[comment]   },
+[comment]   "test8" : {
+[comment]      "reservations": [
+[comment]         { "instances": [ {"state": "running"}, {"state": "stopped"} ] },
+[comment]         { "instances": [ {"state": "terminated"}, {"state": "runnning"} ] }
+[comment]      ]
+[comment]   },
+[comment]   "test9" : [ [0, 1], 2, [3], 4, [5, [6, 7]] ],
+[comment]   "test10" : { "machines": [ {"name": "a", "state": "running"}, {"name": "b", "state": "stopped"}, {"name": "c", "state": "running"} ] },
+[comment]:   "test11" : {
+[comment]:      "people": [
+[comment]:         { "name": "b", "age": 30, "state": {"hired": "ooo"} },
+[comment]:         { "name": "a", "age": 50, "state": {"fired": "ooo"} },
+[comment]:         { "name": "c", "age": 40, "state": {"hired": "atwork"} } ]
+[comment]: <> (} , )
+[comment]: <> ("test12" : { "myarray": [ "foo", "foobar", "barfoo", "bar", "baz", "barbaz", "barfoobaz" ] })
 }
 ```
 
